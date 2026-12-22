@@ -1,0 +1,6 @@
+interface:
+  display_name: "Academic Verification"
+  short_description: "Check evidence, references, APA and assignment criteria"
+  default_prompt: "Use $academic-verification to run Deep and Examiner on my draft. Confirm the report language and ask for missing materials."
+policy:
+  allow_implicit_invocation: true
