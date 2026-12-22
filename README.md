@@ -2,15 +2,27 @@
 
 An AI skill for checking what your sources actually say and how well your work meets an assignment brief. Use it with a paper, project proposal, thesis or a single paragraph. The default review has two sections, **Deep** and **Examiner**. You decide whether to **Revise**.
 
-## Start here
+## Install in ChatGPT
 
-Copy this request into an assistant that supports installing skills from GitHub.
+**[Download skill.zip (v1.0.2)](https://github.com/davidadamjeff/academic-verification/releases/download/v1.0.2/skill.zip)** · [View the release](https://github.com/davidadamjeff/academic-verification/releases/tag/v1.0.2)
 
-> Install the academic-verification skill from https://github.com/davidadamjeff/academic-verification using SKILL.md at the root and its supporting folders. If you cannot install it, tell me and use the workflow for this chat if you can access the files.
+1. Download **skill.zip** above. Keep the ZIP intact for upload. You can skip the two “Source code” downloads on GitHub.
+2. In ChatGPT, open **Plugins → Skills → Add → Upload from your computer**. Select **skill.zip** and follow the prompts.
+3. Check that **Academic Verification** appears under **Installed**. In a new chat, try the request below.
 
-**Manual setup.** [Download the release](https://github.com/davidadamjeff/academic-verification/releases/latest) and extract the source archive. In a skill directory, name the extracted folder `academic-verification` with [SKILL.md](SKILL.md) directly inside. For example, in Codex place it under `~/.agents/skills/` and start a new session. If your app offers skill uploads, follow its [installation instructions](https://help.openai.com/en/articles/20001066-skills-in-chatgpt). A web link alone cannot enable missing installation features.
+> Use Academic Verification. Before we start, tell me the default review mode and ask what I want you to check.
 
-**One chat only.** Attach the extracted instructions, references and templates to a chat that accepts files. Ask it to follow SKILL.md for this review. The optional Python checks can be done manually. Ask which files the assistant could read.
+Expect **Deep + Examiner** and a request for the missing materials and your preferred report language. Use your own language.
+
+**No Skills tab or upload option?** Availability depends on your account and workspace. Check the [ChatGPT Skills guide](https://help.openai.com/en/articles/20001066-skills-in-chatgpt). To try one review without installing, extract the ZIP, attach `SKILL.md` and the files in `references` and `templates` to a chat that accepts files, and ask the assistant to follow them. Ask it to flag any file it cannot read.
+
+## Other ways to install
+
+**Assistants with GitHub installation support** can try this request.
+
+> Install the academic-verification skill from https://github.com/davidadamjeff/academic-verification using SKILL.md at the root and its supporting folders. Tell me if installation is unavailable.
+
+**Codex manual setup.** Extract the ZIP and place the included `academic-verification` folder under `~/.agents/skills/`. Check that [SKILL.md](SKILL.md) is directly inside that folder.
 
 ## Request a review
 
