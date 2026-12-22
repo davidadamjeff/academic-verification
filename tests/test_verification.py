@@ -49,6 +49,16 @@ class ReviewTests(unittest.TestCase):
                 if not url.startswith(("https://", "#")):
                     self.assertTrue((file.parent / url).is_file(), (file, url))
 
+    def test_disclosure_defaults(self):
+        skill = (ROOT / "SKILL.md").read_text(encoding="utf-8")
+        guide = (ROOT / "templates/ai-disclosure.md").read_text(encoding="utf-8")
+        report = (ROOT / "templates/report.md").read_text(encoding="utf-8")
+        self.assertIn("including during Revise", skill)
+        self.assertIn("Never infer a violation", guide)
+        self.assertIn("approves that exact wording", guide)
+        self.assertIn("checklist only", report)
+        self.assertNotIn("individualized sentences by default", skill)
+
     def test_reading_links(self):
         s = (ROOT / "templates/ai-disclosure.md").read_text(encoding="utf-8")
         for fmt in ("full", "pdf"):

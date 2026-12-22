@@ -1,17 +1,26 @@
 # Generative AI disclosure
 
-Use the institution's policy and required wording when provided. Respect any limits on drafting, analysis or editing. If no rule is supplied, use this framework as a proposed disclosure and checklist. Do not assume permission or impose a universal disclosure requirement. Adapt to the genre, language of the manuscript and actual use. Ask for the policy if relevant. Keep the report in the chosen report language.
+## Check meaning before evaluating policy
 
-Compare an existing disclosure with the supplied instructions and known use. Flag omissions, contradictions and unsupported assurances privately. Preserve accurate wording. When absent, provide a short editable disclosure separately in review mode. In authorized revision mode add a suitable draft section if missing unless the user declines or the rules say otherwise. Keep uncertain details as questions outside the manuscript. If even basic facts are unknown, use a clearly marked fill-in draft in the report pending confirmation. Avoid duplicate sections. Do not insert a revision history, internal review comments or canned claims about reviewing the paper. Describe material AI contributions truthfully, including drafting or analysis if they occurred. Never claim the student performed work done by AI.
+Default to review only, even during Revise or school template conversion. Leave the student's disclosure unchanged. Keep feedback in the report. Do not generate a declaration, fill an empty template field or add a new section by default.
 
-## Short, individual disclosure
+1. Locate the applicable course wording and any required form. Respect restrictions on AI support. If the policy is unavailable, state that compliance is unknown. A missing disclosure is a requirement gap only when a known rule requires one.
+2. Identify what the tool actually did, what the student did, and what was incorporated. Distinguish observed actions, student statements and unknowns. Keep suggestions, decisions and implementation distinct. Asking for feedback does not show that the student used it.
+3. If wording could overstate or understate the contribution, quote only the relevant phrase in the report. Explain the possible reading and ask one concrete question if the distinction matters. Never infer a violation from an ambiguous word or translate a narrow task into a broader one.
+4. Compare confirmed actions with the exact rule and cite its location. Report a clear conflict when supported. Do not relabel substantive work as proofreading or inflate proofreading into authorship. Preserve exceptions. Keep unresolved cases open.
 
-Write one or two original sentences in the student's own style. Use the answers below as prompts. Never copy a sample or another student's wording. Do not reproduce this checklist in the paper.
+For example, “AI helped with analysis” could mean that the tool checked grammar in an analysis section, suggested interpretations or coded data. Ask which action occurred, allowing other answers. If the only known action was a suggestion for a heading, do not claim that AI designed the structure.
 
-- Which tool and provider did you use, and for which specific task?
-- What decision or check did you make yourself? Give a concrete example if known.
+## When a disclosure is missing
 
-Only add details required by the course or material to the work. For a literature review, clarify who searched, selected and read the studies. Include data handling, limitations or logs when relevant and confirmed. If facts are missing, ask for them or give the two prompts separately. Never invent personal work, assurance of privacy, independent authorship or checks.
+Give only the relevant prompts in the report, in the chosen report language. Avoid reusable submission text.
+
+- Which tool was used, for what concrete action and on which material?
+- What did the student decide, check or use, and what does the course require them to report?
+
+## When the student explicitly asks for wording
+
+If allowed, use confirmed facts and the institution's required format. Keep optional wording concise, precise and in the manuscript language. Do not add a revision history, unsupported assurances, claims of independent work or a judgment of compliance. Leave unanswered questions outside the proposed text. Show the proposed wording separately. Insert or change a disclosure only after the student approves that exact wording for insertion. A general request to revise the paper does not authorize this step.
 
 ## Suggested reading for the AI check
 
@@ -25,4 +34,4 @@ Never automatically add this paper, a page range or any other reference to a stu
 
 ## Final handoff
 
-At the end, ask the student to read the disclosure, remove inapplicable statements, add missing uses and check it against the final work and course rules. Keep this reminder outside the submitted text.
+At the end, ask the student to check any required disclosure against actual use and the course rules, removing inaccurate statements and adding missing uses. Keep this reminder outside the submitted text.
