@@ -38,7 +38,7 @@ A fictional study on page 7 says “The study did not measure retention.” A dr
 
 ### AI use and authorship
 
-The [AI disclosure check](templates/ai-disclosure.md) flags wording that could exaggerate or minimize what AI did. For example, “help with analysis” could mean proofreading the analysis section or interpreting data. The assistant asks what happened before comparing it with your course rules. If a disclosure is missing, you get a short checklist. Even during Revise, the assistant only proposes wording if you specifically ask and waits for your approval before inserting it. You check the final wording yourself.
+The [AI disclosure check](templates/ai-disclosure.md) flags wording that could exaggerate or minimize what AI did. For example, “help with analysis” could mean proofreading the analysis section or interpreting data. The assistant asks what happened before comparing it with your course rules. If your disclosure is missing or blank, the report offers a short, complete fill-in template with an optional reflection on Parker and Becker (2026), a reference and both reading links. Course rules take priority. Review the brackets and keep the citation only if you read and used the paper. Even during Revise, the assistant waits for your approval before inserting text.
 
 Optional reading on researcher judgment and AI literacy by Parker and Becker (2026), a peer-reviewed, open-access article in *Frontiers in Education*. [Full text](https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2026.1827603/full) · [Download PDF](https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2026.1827603/pdf). It is suggested in the report and never automatically added to your paper.
 
