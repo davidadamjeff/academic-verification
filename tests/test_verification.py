@@ -56,7 +56,12 @@ class ReviewTests(unittest.TestCase):
         self.assertIn("including during Revise", skill)
         self.assertIn("Never infer a violation", guide)
         self.assertIn("approves that exact wording", guide)
-        self.assertIn("checklist only", report)
+        self.assertIn("complete short fill-in template", report)
+        self.assertIn("complete short fill-in template", skill)
+        self.assertIn("[tool and provider]", guide)
+        self.assertIn("Parker and Becker (2026)", guide)
+        self.assertIn("only if read and used", guide)
+        self.assertNotIn("give prompts only", skill)
         self.assertNotIn("individualized sentences by default", skill)
 
     def test_reading_links(self):

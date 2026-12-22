@@ -31,7 +31,7 @@ Separate required changes from suggestions. Include limits, template fit and que
 
 ## Disclosure and next step
 
-Include the [disclosure check](ai-disclosure.md). Show the relevant wording, confirmed task, potential misunderstanding, applicable rule and any question to resolve. If missing, give a short checklist only. Keep the disclosure unchanged during general revisions. Draft only on specific request. Keep the suggested reading and its full text and PDF links separate from student text. Offer Revise with a prioritized scope, keeping the decision to change the paper with the user. For authorized edits include a separate log and recheck results.
+Include the [disclosure check](ai-disclosure.md). Show the relevant wording, confirmed task, potential misunderstanding, applicable rule and any question to resolve. For a missing or blank disclosure include the complete short fill-in template in the report, with the optional article sentence, reference, full text and PDF links, subject to the course rules. Preserve existing disclosures during general revisions. Keep the template separate from the manuscript. Offer Revise with a prioritized scope, keeping the decision to change the paper with the user. For authorized edits include a separate log and recheck results.
 
 | Location | Before | After | Reason and source | Recheck |
 |---|---|---|---|---|
