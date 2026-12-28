@@ -1,6 +1,6 @@
 # Academic Verification
 
-An AI skill for checking what your sources actually say and how well your work meets an assignment brief. Use it with a paper, project proposal, thesis or a single paragraph. The default review has two sections, **Deep** and **Examiner**. You decide whether to **Revise**.
+An agent skill for checking whether the sources in an academic draft support its claims and whether the draft meets the assignment brief. The default report includes an evidence review (**Deep**) and a separate assessment against the rubric (**Examiner**). An optional **Revise** step turns the findings into edits.
 
 ## Install in ChatGPT
 
@@ -18,19 +18,28 @@ Expect **Deep + Examiner** and a request for the missing materials and your pref
 
 ## Other ways to install
 
-**Assistants with GitHub installation support** can try this request.
+### Claude Code
 
-> Install the academic-verification skill from https://github.com/davidadamjeff/academic-verification using SKILL.md at the root and its supporting folders. Tell me if installation is unavailable.
+With Git installed, clone the repository into your personal skills directory.
 
-**Codex manual setup.** Extract the ZIP and place the included `academic-verification` folder under `~/.agents/skills/`. Check that [SKILL.md](SKILL.md) is directly inside that folder.
+```sh
+mkdir -p "$HOME/.claude/skills"
+git clone https://github.com/davidadamjeff/academic-verification.git "$HOME/.claude/skills/academic-verification"
+```
+
+Open Claude Code and enter `/academic-verification`. See the [Claude Code skills guide](https://code.claude.com/docs/en/skills). If you already cloned the skill, update it with `git pull --ff-only` from the existing folder.
+
+### Codex
+
+Extract the release ZIP and place its `academic-verification` folder under `~/.agents/skills/`. Check that [SKILL.md](SKILL.md) is directly inside that folder. Start a new Codex conversation and enter `$academic-verification`.
 
 ## Request a review
 
 > Run Academic Verification on my draft. Use the attached sources and course instructions. Ask me for anything missing before you deliver the report.
 
 - Paste text, attach a Word document or PDF, or share an accessible Google Docs, Drive or other file link. Provide the assignment brief, marking rubric, AI policy and cited literature where available. Use only material you are allowed to share. Keep student work out of public GitHub issues.
-- Speak your own language. The assistant confirms the report language separately and preserves the manuscript language. It announces **APA 7** by default, follows other specified requirements and asks when the edition is in doubt.
-- If relevant, the assistant offers to put your work into your school's template. Supply the actual template if you want this. A review leaves the original alone.
+- Write in your preferred language. The assistant confirms the report language separately and preserves the manuscript language. It announces **APA 7** by default, follows other specified requirements and asks when the edition is in doubt.
+- If you want help applying a school template, supply the template and request that as a separate step.
 
 ## What you get
 
