@@ -2,6 +2,8 @@
 
 An agent skill for checking whether the sources in an academic draft support its claims and whether the draft meets the assignment brief. The default report includes an evidence review (**Deep**) and a separate assessment against the rubric (**Examiner**). An optional **Revise** step turns the findings into edits.
 
+**[Try the 20-minute Python workshop](workshops/quote_check/README.md)** · [ChatGPT](#install-in-chatgpt) · [Claude Code](#claude-code) · [Codex](#codex)
+
 ## Install in ChatGPT
 
 **[Download skill.zip (v1.0.2)](https://github.com/davidadamjeff/academic-verification/releases/download/v1.0.2/skill.zip)** · [View the release](https://github.com/davidadamjeff/academic-verification/releases/tag/v1.0.2)
@@ -57,6 +59,10 @@ A fictional study on page 7 says “The study did not measure retention.” A dr
 
 **Deep** flags the missing word “not” and the unsupported conclusion separately. **Examiner** checks whether the assignment calls for a measured outcome. **Revise** can then propose a precise correction, such as “The study did not assess whether training affected retention.”
 
+### Try it with a support reply
+
+A draft reply claims a 20% improvement. The number appears in the source. What did the team actually measure? In the [quote-check workshop](workshops/quote_check/README.md), you can run the checker on four fictional quotes, build a review tool and compare your decisions with a worked solution. No skill installation or account is required to run the Python examples.
+
 ### AI use and authorship
 
 The [AI disclosure check](templates/ai-disclosure.md) flags wording that could exaggerate or minimize what AI did. For example, “help with analysis” could mean proofreading the analysis section or interpreting data. The assistant asks what happened before comparing it with your course rules. If your disclosure is missing or blank, the report offers a short, complete fill-in template with an optional reflection on Parker and Becker (2026), a reference and both reading links. Course rules take priority. Review the brackets and keep the citation only if you read and used the paper. Even during Revise, the assistant waits for your approval before inserting text.
@@ -74,5 +80,9 @@ python3 scripts/verify_quotes.py --self-test
 python3 scripts/verify_references.py --self-test
 python3 -m unittest discover -s tests -v
 ```
+
+## Development approach
+
+I built Academic Verification with ChatGPT, Codex, Claude and Claude Code. I kept literal text checks in [a small Python script](scripts/verify_quotes.py) so anyone can repeat them. Deciding whether a passage supports a claim takes a second step. The [evidence matrix](templates/report.md) puts the claim, source and reasoning together for a reader to challenge.
 
 [Review scenarios](tests/scenarios.md) · [Change log](CHANGELOG.md) · [MIT license](LICENSE)

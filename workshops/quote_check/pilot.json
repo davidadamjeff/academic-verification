@@ -1,0 +1,15 @@
+{
+  "pages": [
+    {
+      "source_id": "pilot",
+      "locator": "p. 1",
+      "text": "Our target was to reduce repeat contacts by 20%. The pilot tracked attendance only."
+    }
+  ],
+  "quotes": [
+    {"id": "A", "source_id": "pilot", "locator": "p. 1", "quote": "reduce repeat contacts by 20%"},
+    {"id": "B", "source_id": "pilot", "locator": "p. 1", "quote": "reduced repeat contacts by 20%"},
+    {"id": "C", "source_id": "pilot", "locator": "p. 2", "quote": "The pilot tracked attendance only."},
+    {"id": "D", "source_id": "pilot", "locator": "p. 1", "quote": "The pilot tracked attendance only."}
+  ]
+}
