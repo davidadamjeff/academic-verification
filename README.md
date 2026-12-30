@@ -1,6 +1,10 @@
 # Academic Verification
 
-An agent skill for checking whether the sources in an academic draft support its claims and whether the draft meets the assignment brief. The default report includes an evidence review (**Deep**) and a separate assessment against the rubric (**Examiner**). An optional **Revise** step turns the findings into edits.
+**An exact quote—or a real DOI—does not prove a source supports a claim.**
+
+Academic Verification is an agent skill that catches stretched citations, missing negations, wrong page references, and unmet assignment criteria before you submit. Its default report separates source verification (**Deep**) from rubric assessment (**Examiner**), followed by an optional **Revise** step that turns verified findings into edits.
+
+For high-stakes drafts, pair it with [cross-agent](https://github.com/davidadamjeff/cross-agent) to run independent blind reviews across ChatGPT/Codex, Claude (Code), and Gemini (Antigravity) using your existing subscriptions.
 
 **[Try the 20-minute Python workshop](workshops/quote_check/README.md)** · [ChatGPT](#install-in-chatgpt) · [Claude Code](#claude-code) · [Codex](#codex)
 
