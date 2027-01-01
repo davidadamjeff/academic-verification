@@ -1,5 +1,7 @@
 # Academic Verification
 
+[![Tests](https://github.com/davidadamjeff/academic-verification/actions/workflows/tests.yml/badge.svg)](https://github.com/davidadamjeff/academic-verification/actions/workflows/tests.yml)
+
 **An exact quote—or a real DOI—does not prove a source supports a claim.**
 
 Academic Verification is an agent skill that catches stretched citations, missing negations, wrong page references, and unmet assignment criteria before you submit. Its default report separates source verification (**Deep**) from rubric assessment (**Examiner**), followed by an optional **Revise** step that turns verified findings into edits.
